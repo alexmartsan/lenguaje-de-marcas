@@ -5,12 +5,13 @@
 body{
     background-color: darkblue;
     font-family: scoreboard;
+    text-align: center;
 }
 h1{
     color: white;
     font-family: 'Courier New', Courier, monospace;
 }
-.documento{
+.game{
     display: flex;
 }
 .equipo{
@@ -19,6 +20,11 @@ h1{
 .marcador{
     background-color: black;
     color: red;
-    align-content: center;
+    text-align: center;
     font-size: xx-large;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.reset{
+    align-content: center;
 }
