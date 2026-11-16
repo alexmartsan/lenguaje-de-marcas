@@ -1,0 +1,24 @@
+@font-face {
+    font-family: scoreboard;
+    src: url(scoreboard.ttf);
+}
+body{
+    background-color: darkblue;
+    font-family: scoreboard;
+}
+h1{
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+}
+.documento{
+    display: flex;
+}
+.equipo{
+    margin: 20px;
+}
+.marcador{
+    background-color: black;
+    color: red;
+    align-content: center;
+    font-size: xx-large;
+}
