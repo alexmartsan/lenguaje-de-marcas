@@ -1,0 +1,87 @@
+body {
+    padding: 20px;
+    background-color: rgb(229, 232, 241);
+    font-family: sans-serif;
+}
+
+img {
+    width: 95%;
+    height: 20%;
+    max-height: 150px;
+    border-radius: 15px;
+    margin: 5px;
+}
+
+.columns {
+    display: flex;
+}
+
+.column {
+    width: 25%;
+}
+
+.tarjeta {
+    height: auto;
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px;
+    margin: 10px;
+    box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.2), 0 2px 2px 0 rgba(0, 0, 0, 0.2);
+}
+
+.tarjeta b {
+    font-size: large;
+}
+
+.tarjeta p {
+    color: gray;
+}
+
+h2 {
+    margin-left: 12px;
+}
+
+div .low {
+    font-size: small;
+    background-color: green;
+    padding: 5px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+}
+
+div .medium {
+    font-size: small;
+    background-color: deepskyblue;
+    padding: 5px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+}
+
+div .high {
+    font-size: small;
+    background-color: rgb(197, 76, 151);
+    padding: 5px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+}
+
+div .date {
+    font-size: small;
+    float: right;
+    color: lightgray;
+}
+
+
+
+@media screen and (max-width: 768px) {
+    .columns {
+        display: inline;
+    }
+
+    .column {
+        width: fit-content;
+    }
+}
