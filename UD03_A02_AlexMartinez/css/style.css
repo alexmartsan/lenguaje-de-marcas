@@ -25,6 +25,9 @@ h1{
     padding: 20px;
     margin-bottom: 20px;
 }
-.reset{
-    align-content: center;
+
+input{
+    background-color: darkblue;
+    color: white;
+    border-color: white;
 }

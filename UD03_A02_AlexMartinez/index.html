@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
+
 </head>
 
 <body>
@@ -14,9 +15,9 @@
                 <h1>HOME</h1>
                 <div class="marcador" id="puntuacion1">0</div>
                 <div>
-                    <input type="button" value="+1">
-                    <input type="button" value="+2">
-                    <input type="button" value="+3">
+                    <input type="button" value="+1" onclick="plus1();">
+                    <input type="button" value="+2" onclick="plus2();">
+                    <input type="button" value="+3" onclick="plus3();">
                 </div>
 
             </div>
@@ -25,16 +26,18 @@
                 <h1>GUEST</h1>
                 <div class="marcador" id="puntuacion2">0</div>
                 <div>
-                    <input type="button" value="+1">
-                    <input type="button" value="+2">
-                    <input type="button" value="+3">
+                    <input type="button" value="+1" onclick="guestPlus1();">
+                    <input type="button" value="+2" onclick="guestPlus2();">
+                    <input type="button" value="+3" onclick="guestPlus3();">
                 </div>
             </div>
+            
         </div>
         <div class="reset">
-            <input type="button" value="NEW GAME">
+            <input type="button" value="NEW GAME" onclick="newGame();">
         </div>
     </div>
 </body>
+<script type="text/Javascript" src="javascript/script.js"></script>
 
 </html>
