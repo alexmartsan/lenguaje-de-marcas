@@ -6,6 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
+    <script type="text/Javascript" src="javascript/script.js"></script>
 </head>
 
 <body>
@@ -17,31 +18,36 @@
             </div><br>
             <div class="tip">
                 <div>Select Tip %</div>
-                <div class="buttons">
-                    <input type="button" value="5%">
-                    <input type="button" value="10%">
-                    <input type="button" value="15%">
-                    <input type="button" value="25%">
-                    <input type="button" value="50%">
+                <div class="buttons"> 
+                    <input type="button" value="5%" onclick="tip1();">
+                    <input type="button" value="10%" onclick="tip2();">
+                    <input type="button" value="15%" onclick="tip3();">
+                    <input type="button" value="25%" onclick="tip4();">
+                    <input type="button" value="50%" onclick="tip5();">
                 </div>
             </div><br>
             <div class="people">
                 Number of People <br>
-                <input type="text" id="people" placeholder="0">
+                <input type="text" id="people" placeholder="1">
             </div>
         </div>
         <div class="result">
-            <div>
-                <div><b>Tip Amount</b>/ person</div>
-                <div id="tipAmount">$0.00</div>
+            <div class="result_display">
+                <div class="total_text">
+                    <div><b>Tip Amount</b></div>
+                    <div>/ person</div>
+                </div>
+                <div class="number" id="tip">$0.00</div>
             </div>
-            <div>
-                <div><b>Total</b>/ person</div>
-                <div id="total">$0.00</div>
+            <div class="result_display">
+                <div class="total_text">
+                    <div><b>Total</b></div>
+                    <div>/ person</div>
+                </div>
+                <div class="number" id="total">$0.00</div>
+
             </div>
         </div>
     </div>
 </body>
-<script></script>
-
 </html>

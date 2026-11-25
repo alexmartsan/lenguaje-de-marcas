@@ -22,8 +22,19 @@ body{
     border-radius: 10px;
     margin-left: 20px;
 }
-.result div{
+.number{
+    color: #2C958E;
+    font-weight: bold;
+    font-size: x-large;
+}
+.total_text b{
+    color: white;
+}
+
+.result_display {
     display: flex;
+    justify-content: space-between;
+    
 }
 input[type="button"]{
     background-color: #00474b;
