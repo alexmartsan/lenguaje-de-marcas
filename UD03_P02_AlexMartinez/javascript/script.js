@@ -36,7 +36,7 @@ function calcular() {
     let resultadoTotal = document.getElementById("total");
 
     let propina = factura * (porcentaje / 100);
-    let propinaPersona = propina/personas;
+    let propinaPersona = propina / personas;
 
     let totalPersona = (factura + propina) / personas;
 
