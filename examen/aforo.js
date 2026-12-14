@@ -1,20 +1,20 @@
-personas = document.getElementById("personasDentro");
-personasContador = 0;
-aforo = document.getElementById("aforoMaximo");
-nuevoAforo = document.getElementById("nuevoMaximo");
-aforoActual = 10;
+var personas = document.getElementById("personasDentro");
+var personasContador = 0;
+var aforo = document.getElementById("aforoMaximo");
+var nuevoAforo = document.getElementById("nuevoMaximo");
+var aforoActual = 10;
+num = document.getElementById("num");
 
 function entrada() {
     if (personasContador < 10) {
-        personasContador = personasContador + 1;
-        personaNum = personasContador.toString();
-        if(personasContador = aforoActual){
-            personaText.style.color = "#ff0000";
+        personasContador += 1;
+        if (personasContador == aforoActual) {
+            num.style.color = "#ff0000";
         }
-        else{
-            personaText.style.color = "#000000";
+        else {
+            num.style.color = "#000000";
         }
-        personas.innerText = "Personas dentro: " + personaNum;
+        num.innerText = personasContador;
     }
 }
 
