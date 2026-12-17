@@ -6,8 +6,8 @@ var aforoActual = 10;
 num = document.getElementById("num");
 
 function entrada() {
-    if (personasContador < 10) {
-        personasContador += 1;
+    if (personasContador < aforoActual) {
+        personasContador = personasContador + 1;
         if (personasContador == aforoActual) {
             num.style.color = "#ff0000";
         }
@@ -21,7 +21,7 @@ function entrada() {
 function salida() {
     if (personasContador > 0) {
         personasContador = personasContador - 1;
-        personas.innerText = "Personas dentro: " + personasContador;
+        num.innerText = personasContador;
     }
 }
 
@@ -34,5 +34,11 @@ function actualizar() {
     else {
         aforoActual = valor;
         aforo.innerText = "Aforo maximo: " + valor;
+        if (personasContador == aforoActual) {
+            num.style.color = "#ff0000";
+        }
+        else {
+            num.style.color = "#000000";
+        }
     }
 }
